@@ -1,10 +1,11 @@
 # Proyek Akhir: Sistem AI (RAG & MCP)
 
-Deadline: 2 Minggu (12 Desember 2026)
+Deadline: Minggu, 20 Desember 2026 pukul 23.59 WIB.
 
 - Referensi: [Modul Dokumentasi AI](https://ksm-aiot-upnvj.github.io/learning/ai/ai-systems/overview/)
 - Referensi RAG: [TabRAG](https://github.com/Dzoel31/TabRAG)
 - Referensi MCP: [Hands-on MCP](https://ksm-aiot-upnvj.github.io/learning/hands-on/mcp-sensor/)
+- Tempat Pengumpulan: [Form Pengumpulan Proyek Akhir](https://forms.gle/6Jw4PnKe5oaL8ZWf6)
 
 Kalian bisa menjalankan dan mempelajari referensi RAG dan MCP di laptop masing-masing. Jika kalian menjalankan TabRAG, kalian bisa menggunakan Qdrant sebagai alternatif dari ElasticSearch. 
 
@@ -108,6 +109,7 @@ Jangan mengunggah API key, password, atau kredensial lain ke GitHub.
 - [ ] Fitur RAG atau MCP yang dipilih benar-benar digunakan dalam alur jawaban.
 - [ ] Saya bisa menunjukkan bukti sumber jawaban.
 - [ ] Saya mencoba kasus ketika informasi atau data tidak tersedia.
+- [ ] Screenshot hasil uji coba 3 skenario demo sudah dilampirkan di README.
 - [ ] Tidak ada API key atau password di repo.
 - [ ] Saya memahami cara kerja aplikasi yang saya buat.
 
