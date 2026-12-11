@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.17.3 (2026-12-11)
+
+### Documentation
+
+- **ai**: Add submission form and extend deadline
+  ([`8cb608e`](https://github.com/ksm-aiot-upnvj/learning/commit/8cb608e4576067fbb6262adcb50ac055b0703dea))
+
+
 ## v1.17.2 (2026-11-28)
 
 ### Documentation
